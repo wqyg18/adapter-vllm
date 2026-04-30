@@ -1,0 +1,15 @@
+[project]
+name = "adapter-vllm"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "vllm>=0.20.0",
+]
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project.entry-points."vllm.general_plugins"]
+xbing3_model = "xbing3_vllm:register"
